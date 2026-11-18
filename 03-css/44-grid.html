@@ -10,28 +10,24 @@
 			grid-template-columns: 1fr 5fr 2fr;
 			grid-template-rows: 5fr 20fr 5fr;
 			grid-gap: 10px;
-			min-height: 100vh;
-		}
+			min-height: 100dvh;
 
-		header {
-			grid-column-start: 1;
-			grid-column-end: 4;
-		}
+            header, 
+            footer {
+                grid-column-start: 1;
+                grid-column-end: 4;
+            }
 
-		footer {
-			grid-column-start: 1;
-			grid-column-end: 4;
-		}
-
-		.wrapper * {
-			background: #4875b4;
-            color: #c5d0e6;
-            font-family: Arial;
-			display: flex;
-			justify-content: center;
-			align-items: center;
-			margin-bottom: 1px;
-			margin-right: 1px;
+            & * {
+                background: #663399;
+                color: #d8b3fe;
+                font-family: Arial;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin-bottom: 1px;
+                margin-right: 1px;
+            }
 		}
 	</style>
 </head>
